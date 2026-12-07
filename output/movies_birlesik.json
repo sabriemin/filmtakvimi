@@ -70,22 +70,22 @@
     "kaynak": "Vizyondaki Film"
   },
   {
-    "title": "Buddy",
-    "link": "https://www.paribucineverse.com/korku-filmleri/buddy-filmi-izle",
-    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~d28f3593-7b78-4de4-a62e-afe32eaa6e1a",
-    "trailer": "https://cdn-video.marsgate.tr/m3u/274",
-    "genre": "Korku",
-    "summary": "Görünüşte neşeli olan bir televizyon programının içinde mahsur kalan çocuklar, programın sevilen ama kötü niyetli sunucusu Buddy'nin uğursuz pençesinden kurtulmanın bir yolunu bulmak zorundadır. Buddy, yıllardır oturma odalarına neşe ve hayat dersleri taşıyan, parlak turuncu bir tek boynuzlu attır. Rengârenk televizyon şovunda bir grup çocuk günlerini şarkı söyleyerek, dans ederek ve birbirlerine yardım ederek geçirirken Buddy de etrafına mutluluk saçar. Ancak çocuklardan birinin onunla oynamayı reddetmesiyle her şey değişir. Bu durumu kabullenemeyen Buddy'nin tepkisi, kusursuz görünen bu renkli dünyanın ardındaki karanlığı ortaya çıkarmaya başlar.",
-    "date": "20261127",
-    "kaynak": "Vizyondaki Film"
-  },
-  {
     "title": "İdeal Koca",
     "link": "https://www.paribucineverse.com/fantastik-filmleri/ideal-koca-filmi-izle",
     "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~a9e2883b-74a1-4471-8480-89fd97676b86",
     "trailer": "https://cdn-video.marsgate.tr/m3u/204",
     "genre": "Fantastik",
     "summary": "Deniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir Balıkçı Kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle, muhafazakâr kasabada, bu alışılmadık aşk büyük bir öfke, kıskançlık ve kaos dalgasını tetikler.",
+    "date": "20261127",
+    "kaynak": "Vizyondaki Film"
+  },
+  {
+    "title": "Buddy",
+    "link": "https://www.paribucineverse.com/korku-filmleri/buddy-filmi-izle",
+    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~d28f3593-7b78-4de4-a62e-afe32eaa6e1a",
+    "trailer": "https://cdn-video.marsgate.tr/m3u/274",
+    "genre": "Korku",
+    "summary": "Görünüşte neşeli olan bir televizyon programının içinde mahsur kalan çocuklar, programın sevilen ama kötü niyetli sunucusu Buddy'nin uğursuz pençesinden kurtulmanın bir yolunu bulmak zorundadır. Buddy, yıllardır oturma odalarına neşe ve hayat dersleri taşıyan, parlak turuncu bir tek boynuzlu attır. Rengârenk televizyon şovunda bir grup çocuk günlerini şarkı söyleyerek, dans ederek ve birbirlerine yardım ederek geçirirken Buddy de etrafına mutluluk saçar. Ancak çocuklardan birinin onunla oynamayı reddetmesiyle her şey değişir. Bu durumu kabullenemeyen Buddy'nin tepkisi, kusursuz görünen bu renkli dünyanın ardındaki karanlığı ortaya çıkarmaya başlar.",
     "date": "20261127",
     "kaynak": "Vizyondaki Film"
   },
@@ -340,6 +340,16 @@
     "kaynak": "Gelecek Film"
   },
   {
+    "title": "Günahkâr Üçlü",
+    "date": "20261211",
+    "link": "https://www.paribucineverse.com/suc-filmleri/gunahk%C3%A2r-uclu-filmi-izle",
+    "bilet_link": null,
+    "trailer": "https://cdn-video.marsgate.tr/m3u/313",
+    "genre": "Suç",
+    "summary": "1870’lerin çalkantılı Montana’sında Isaac Broadway, işlemediğini söylediği bir suçtan dolayı idam edilmeden önce uzun zamandır görüşmediği oğlu Henry’den kendisini tuzağa düşüren adamı bulup öldürmesini ister. Babasının son arzusunu yerine getirmek için Trinity kasabasına giden Henry, burada babasının geçmişinin sandığından çok daha karmaşık olduğunu keşfeder. Kendini kasabanın düzenini korumaya çalışan Şerif Gabriel Dove ile geçmişten kalan hesapları kapatmaya kararlı gizemli St. Christopher arasında bulan Henry, gömülü sırlar ve kayıp bir servet uğruna başlayan çatışmanın ortasında kime güveneceğine ve ailesinden kalan mirasın gerçekte ne anlama geldiğine karar vermek zorunda kalır.",
+    "kaynak": "Gelecek Film"
+  },
+  {
     "title": "Hayalet Şarkısı",
     "date": "20261211",
     "link": "https://www.paribucineverse.com/dram-filmleri/hayalet-sarkisi-filmi-izle",
@@ -354,7 +364,7 @@
     "date": "20261211",
     "link": "https://www.paribucineverse.com/gerilim-filmleri/kadim-mavi-filmi-izle",
     "bilet_link": null,
-    "trailer": "Fragman bağlantısı yok",
+    "trailer": "https://cdn-video.marsgate.tr/m3u/314",
     "genre": "Gerilim",
     "summary": "Ege’nin küçük bir sahil kasabasında yaşayan yalnız balıkçı Kenan Yelkıran, borçları nedeniyle teknesine el konulmasının ardından hayatını değiştirecek bir karar alır. Gecenin karanlığında teknesini geri alan Kenan, ölümcül bir fırtınanın ortasında kaybolur. Herkes onun denizde hayatını kaybettiğini düşünürken Kenan, iki ay sonra hiçbir şey hatırlamadan kasabasına geri döner. Ancak bu beklenmedik dönüş, kasabada şüphe ve huzursuzluğu beraberinde getirir. Kasabanın geçmişine uzanan gizem, antik bir mozaiğin restorasyonu üzerinde çalışan Özlem’in keşifleriyle farklı bir boyut kazanır. Kenan’ın zihnini ele geçiren antik çağların lanetli ruhları Menodora ve Phôsagora, onu geçmişiyle yüzleşmeye sürükler. Kabuslar, sanrılar ve parçalanan gerçeklik algısı arasında kendi bilinçaltına gömdüğü korkunç sırra yaklaşan Kenan, kadim bir günah döngüsünü kırmak zorundadır.",
     "kaynak": "Gelecek Film"
