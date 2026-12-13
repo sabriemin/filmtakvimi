@@ -120,22 +120,22 @@
     "kaynak": "Vizyondaki Film"
   },
   {
-    "title": "Hikâye",
-    "link": "https://www.paribucineverse.com/komedi-filmleri/hik%C3%A2ye-filmi-izle",
-    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~cc1caf87-43d3-4918-963a-9845b2de8f8b",
-    "trailer": "https://cdn-video.marsgate.tr/m3u/278",
-    "genre": "Komedi",
-    "summary": "Kırk yaşındaki gangster Hadoota, kaçırdığı bir tanığın yerini unutunca çareyi hipnoz terapistinde arar. Zihninin derinliklerindeki bu kayıp bilgiye ulaşmak için çıktığı yolculuk, onu yalnızca eski düşmanları ve geçmişiyle değil, asıl kendisiyle yüzleşmeye zorlayacaktır.",
-    "date": "20261127",
-    "kaynak": "Vizyondaki Film"
-  },
-  {
     "title": "İdeal Koca",
     "link": "https://www.paribucineverse.com/fantastik-filmleri/ideal-koca-filmi-izle",
     "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~a9e2883b-74a1-4471-8480-89fd97676b86",
     "trailer": "https://cdn-video.marsgate.tr/m3u/204",
     "genre": "Fantastik",
     "summary": "Deniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir Balıkçı Kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle, muhafazakâr kasabada, bu alışılmadık aşk büyük bir öfke, kıskançlık ve kaos dalgasını tetikler.",
+    "date": "20261127",
+    "kaynak": "Vizyondaki Film"
+  },
+  {
+    "title": "Hikâye",
+    "link": "https://www.paribucineverse.com/komedi-filmleri/hik%C3%A2ye-filmi-izle",
+    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~cc1caf87-43d3-4918-963a-9845b2de8f8b",
+    "trailer": "https://cdn-video.marsgate.tr/m3u/278",
+    "genre": "Komedi",
+    "summary": "Kırk yaşındaki gangster Hadoota, kaçırdığı bir tanığın yerini unutunca çareyi hipnoz terapistinde arar. Zihninin derinliklerindeki bu kayıp bilgiye ulaşmak için çıktığı yolculuk, onu yalnızca eski düşmanları ve geçmişiyle değil, asıl kendisiyle yüzleşmeye zorlayacaktır.",
     "date": "20261127",
     "kaynak": "Vizyondaki Film"
   },
@@ -247,6 +247,16 @@
     "genre": "Korku",
     "summary": "Evlilik sorunları yaşayan bir ailede yaşayan 8 yaşındaki Bela, dolabından çıkan ürkütücü bir varlıkla karşı karşıya kalır. Bela’nın “Diğer Anne” olarak adlandırdığı bu varlık, hem kendisi hem de ailesi için giderek daha büyük bir tehdit haline gelir.",
     "date": "20261009",
+    "kaynak": "Vizyondaki Film"
+  },
+  {
+    "title": "Efsaneler Takımı: Görev İstanbul",
+    "link": "https://www.paribucineverse.com/animasyon-filmleri/efsaneler-takimi-gorev-istanbul-filmi-izle",
+    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~a6411f9b-a23b-494f-956e-0be0c91753f3",
+    "trailer": "https://cdn-video.marsgate.tr/m3u/160",
+    "genre": "Animasyon",
+    "summary": "Efsaneler Takımı, Anadolu’nun eşsiz doğasından ilham alan hayvan karakterler ve onlara eşlik eden iki cesur çocuktan oluşan özel bir ekibin, Türkiye’nin dört bir yanındaki kötülüklerle mücadelesini konu alıyor. Bu büyük serüvenin ilk durağı ise gizem ve tarihin kalbi olan İstanbul'dur.",
+    "date": "20261002",
     "kaynak": "Vizyondaki Film"
   },
   {
