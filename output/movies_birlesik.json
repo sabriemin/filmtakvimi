@@ -20,6 +20,16 @@
     "kaynak": "Vizyondaki Film"
   },
   {
+    "title": "Seni İstiyorum",
+    "link": "https://www.paribucineverse.com/romantik-filmleri/seni-istiyorum-filmi-izle",
+    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~ad86af5d-454c-4580-b842-b74d12723241",
+    "trailer": "https://cdn-video.marsgate.tr/m3u/211",
+    "genre": "Romantik",
+    "summary": "Temiz yüzlü bir genç olan Elliot ünlü, ikonik ve provokatif sanatçı Erika Tracy’nin yanında işe başladığında hayalleri gerçek olur. Erika, Elliot’ı sanat hayatında bir ilham perisi gibi kullanmaya başlar. Ancak çok geçmeden Elliot kendisini boyunu aşan bir maceranın içinde bulur. Erika’nın sunduğu dünyada tutku, güç ve ihanetin yanı sıra cinayet de vardır.",
+    "date": "20261211",
+    "kaynak": "Vizyondaki Film"
+  },
+  {
     "title": "Finnik: Görünmezlik Macerası",
     "link": "https://www.paribucineverse.com/animasyon-filmleri/finnik-gorunmezlik-macerasi-filmi-izle",
     "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~f75e424a-721f-4328-9108-a237b03fe6a5",
@@ -36,16 +46,6 @@
     "trailer": "https://cdn-video.marsgate.tr/m3u/313",
     "genre": "Suç",
     "summary": "1870’lerin çalkantılı Montana’sında Isaac Broadway, işlemediğini söylediği bir suçtan dolayı idam edilmeden önce uzun zamandır görüşmediği oğlu Henry’den kendisini tuzağa düşüren adamı bulup öldürmesini ister. Babasının son arzusunu yerine getirmek için Trinity kasabasına giden Henry, burada babasının geçmişinin sandığından çok daha karmaşık olduğunu keşfeder. Kendini kasabanın düzenini korumaya çalışan Şerif Gabriel Dove ile geçmişten kalan hesapları kapatmaya kararlı gizemli St. Christopher arasında bulan Henry, gömülü sırlar ve kayıp bir servet uğruna başlayan çatışmanın ortasında kime güveneceğine ve ailesinden kalan mirasın gerçekte ne anlama geldiğine karar vermek zorunda kalır.",
-    "date": "20261211",
-    "kaynak": "Vizyondaki Film"
-  },
-  {
-    "title": "Seni İstiyorum",
-    "link": "https://www.paribucineverse.com/romantik-filmleri/seni-istiyorum-filmi-izle",
-    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~ad86af5d-454c-4580-b842-b74d12723241",
-    "trailer": "https://cdn-video.marsgate.tr/m3u/211",
-    "genre": "Romantik",
-    "summary": "Temiz yüzlü bir genç olan Elliot ünlü, ikonik ve provokatif sanatçı Erika Tracy’nin yanında işe başladığında hayalleri gerçek olur. Erika, Elliot’ı sanat hayatında bir ilham perisi gibi kullanmaya başlar. Ancak çok geçmeden Elliot kendisini boyunu aşan bir maceranın içinde bulur. Erika’nın sunduğu dünyada tutku, güç ve ihanetin yanı sıra cinayet de vardır.",
     "date": "20261211",
     "kaynak": "Vizyondaki Film"
   },
@@ -120,22 +120,22 @@
     "kaynak": "Vizyondaki Film"
   },
   {
-    "title": "İdeal Koca",
-    "link": "https://www.paribucineverse.com/fantastik-filmleri/ideal-koca-filmi-izle",
-    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~a9e2883b-74a1-4471-8480-89fd97676b86",
-    "trailer": "https://cdn-video.marsgate.tr/m3u/204",
-    "genre": "Fantastik",
-    "summary": "Deniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir Balıkçı Kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle, muhafazakâr kasabada, bu alışılmadık aşk büyük bir öfke, kıskançlık ve kaos dalgasını tetikler.",
-    "date": "20261127",
-    "kaynak": "Vizyondaki Film"
-  },
-  {
     "title": "Hikâye",
     "link": "https://www.paribucineverse.com/komedi-filmleri/hik%C3%A2ye-filmi-izle",
     "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~cc1caf87-43d3-4918-963a-9845b2de8f8b",
     "trailer": "https://cdn-video.marsgate.tr/m3u/278",
     "genre": "Komedi",
     "summary": "Kırk yaşındaki gangster Hadoota, kaçırdığı bir tanığın yerini unutunca çareyi hipnoz terapistinde arar. Zihninin derinliklerindeki bu kayıp bilgiye ulaşmak için çıktığı yolculuk, onu yalnızca eski düşmanları ve geçmişiyle değil, asıl kendisiyle yüzleşmeye zorlayacaktır.",
+    "date": "20261127",
+    "kaynak": "Vizyondaki Film"
+  },
+  {
+    "title": "İdeal Koca",
+    "link": "https://www.paribucineverse.com/fantastik-filmleri/ideal-koca-filmi-izle",
+    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~a9e2883b-74a1-4471-8480-89fd97676b86",
+    "trailer": "https://cdn-video.marsgate.tr/m3u/204",
+    "genre": "Fantastik",
+    "summary": "Deniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir Balıkçı Kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle, muhafazakâr kasabada, bu alışılmadık aşk büyük bir öfke, kıskançlık ve kaos dalgasını tetikler.",
     "date": "20261127",
     "kaynak": "Vizyondaki Film"
   },
@@ -240,16 +240,6 @@
     "kaynak": "Vizyondaki Film"
   },
   {
-    "title": "Diğer Anne",
-    "link": "https://www.paribucineverse.com/korku-filmleri/diger-anne-filmi-izle",
-    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~c3cc59f1-a50e-41c0-98aa-3525f2ada960",
-    "trailer": "https://cdn-video.marsgate.tr/m3u/197",
-    "genre": "Korku",
-    "summary": "Evlilik sorunları yaşayan bir ailede yaşayan 8 yaşındaki Bela, dolabından çıkan ürkütücü bir varlıkla karşı karşıya kalır. Bela’nın “Diğer Anne” olarak adlandırdığı bu varlık, hem kendisi hem de ailesi için giderek daha büyük bir tehdit haline gelir.",
-    "date": "20261009",
-    "kaynak": "Vizyondaki Film"
-  },
-  {
     "title": "The Odyssey",
     "link": "https://www.paribucineverse.com/aksiyon-filmleri/the-odyssey-filmi-izle",
     "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~3f8609ac-3624-40cc-b715-2aab5ad4f799",
@@ -280,13 +270,13 @@
     "kaynak": "Gelecek Film"
   },
   {
-    "title": "Quiz Night; Çöl Gezegeni Sınavı Part 2",
-    "date": "20261215",
-    "link": "https://www.paribucineverse.com/gosteri-filmleri/quiz-night-col-gezegeni-sinavi-part-2-filmi-izle",
+    "title": "Her Defa",
+    "date": "20261218",
+    "link": "https://www.paribucineverse.com/dram-filmleri/her-defa-filmi-izle",
     "bilet_link": null,
     "trailer": "Fragman bağlantısı yok",
-    "genre": "Gösteri",
-    "summary": "Dune hayranlarının karakterler, film ve kitap detayları hakkındaki bilgilerini rekabetçi ve eğlenceli bir ortamda sınadığı tematik bir etkinliktir.",
+    "genre": "Dram",
+    "summary": "Jessie, annesi ve kız kardeşi ile birlikte tatile çıkmak üzeredir ama öncesinde sevgilisi Lux ile buluşmak için gizlice evden kaçar. Gün doğumunu izlemek için yüksek bir binanın tepesine çıkarlar, Lux burada uyuyakaldığı sırada Jessie yanlışlıkla düşer ve hayatını kaybeder. Bu kayıptan sonra annesi Ella ve kardeşi Melli zor da olsa hayatlarına devam ederler, ta ki Lux yeniden hayatlarına girene kadar.",
     "kaynak": "Gelecek Film"
   },
   {
