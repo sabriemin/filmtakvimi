@@ -20,16 +20,6 @@
     "kaynak": "Vizyondaki Film"
   },
   {
-    "title": "Seni İstiyorum",
-    "link": "https://www.paribucineverse.com/romantik-filmleri/seni-istiyorum-filmi-izle",
-    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~ad86af5d-454c-4580-b842-b74d12723241",
-    "trailer": "https://cdn-video.marsgate.tr/m3u/211",
-    "genre": "Romantik",
-    "summary": "Temiz yüzlü bir genç olan Elliot ünlü, ikonik ve provokatif sanatçı Erika Tracy’nin yanında işe başladığında hayalleri gerçek olur. Erika, Elliot’ı sanat hayatında bir ilham perisi gibi kullanmaya başlar. Ancak çok geçmeden Elliot kendisini boyunu aşan bir maceranın içinde bulur. Erika’nın sunduğu dünyada tutku, güç ve ihanetin yanı sıra cinayet de vardır.",
-    "date": "20261211",
-    "kaynak": "Vizyondaki Film"
-  },
-  {
     "title": "Finnik: Görünmezlik Macerası",
     "link": "https://www.paribucineverse.com/animasyon-filmleri/finnik-gorunmezlik-macerasi-filmi-izle",
     "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~f75e424a-721f-4328-9108-a237b03fe6a5",
@@ -46,6 +36,16 @@
     "trailer": "https://cdn-video.marsgate.tr/m3u/313",
     "genre": "Suç",
     "summary": "1870’lerin çalkantılı Montana’sında Isaac Broadway, işlemediğini söylediği bir suçtan dolayı idam edilmeden önce uzun zamandır görüşmediği oğlu Henry’den kendisini tuzağa düşüren adamı bulup öldürmesini ister. Babasının son arzusunu yerine getirmek için Trinity kasabasına giden Henry, burada babasının geçmişinin sandığından çok daha karmaşık olduğunu keşfeder. Kendini kasabanın düzenini korumaya çalışan Şerif Gabriel Dove ile geçmişten kalan hesapları kapatmaya kararlı gizemli St. Christopher arasında bulan Henry, gömülü sırlar ve kayıp bir servet uğruna başlayan çatışmanın ortasında kime güveneceğine ve ailesinden kalan mirasın gerçekte ne anlama geldiğine karar vermek zorunda kalır.",
+    "date": "20261211",
+    "kaynak": "Vizyondaki Film"
+  },
+  {
+    "title": "Seni İstiyorum",
+    "link": "https://www.paribucineverse.com/romantik-filmleri/seni-istiyorum-filmi-izle",
+    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~ad86af5d-454c-4580-b842-b74d12723241",
+    "trailer": "https://cdn-video.marsgate.tr/m3u/211",
+    "genre": "Romantik",
+    "summary": "Temiz yüzlü bir genç olan Elliot ünlü, ikonik ve provokatif sanatçı Erika Tracy’nin yanında işe başladığında hayalleri gerçek olur. Erika, Elliot’ı sanat hayatında bir ilham perisi gibi kullanmaya başlar. Ancak çok geçmeden Elliot kendisini boyunu aşan bir maceranın içinde bulur. Erika’nın sunduğu dünyada tutku, güç ve ihanetin yanı sıra cinayet de vardır.",
     "date": "20261211",
     "kaynak": "Vizyondaki Film"
   },
@@ -273,7 +273,7 @@
     "title": "Her Defa",
     "date": "20261218",
     "link": "https://www.paribucineverse.com/dram-filmleri/her-defa-filmi-izle",
-    "bilet_link": null,
+    "bilet_link": "https://www.paribucineverse.com/biletleme/~step~session~film~2ce63629-2a89-4d36-b39a-0b3c5c1b485d",
     "trailer": "Fragman bağlantısı yok",
     "genre": "Dram",
     "summary": "Jessie, annesi ve kız kardeşi ile birlikte tatile çıkmak üzeredir ama öncesinde sevgilisi Lux ile buluşmak için gizlice evden kaçar. Gün doğumunu izlemek için yüksek bir binanın tepesine çıkarlar, Lux burada uyuyakaldığı sırada Jessie yanlışlıkla düşer ve hayatını kaybeder. Bu kayıptan sonra annesi Ella ve kardeşi Melli zor da olsa hayatlarına devam ederler, ta ki Lux yeniden hayatlarına girene kadar.",
