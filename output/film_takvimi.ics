@@ -3,248 +3,192 @@ X-WR-CALNAME:Paribu Cineverse Film Takvimi
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Romantik\n📄 Özet: Üç kuşağa yayılan görünmez bir bağ\, yıllar sonra organ bağışı projesinde yolları kesişen Özgür ve Mavi’yi ortak geçmişlerinden habersiz biçimde bir araya getirir. 1960’ların Ankara’sında bir çocuğun annesinden kalan kutuyu bir kız çocuğuna vermesiyle başlayan bağ\, kutunun yıllar boyunca el değiştirmesiyle farklı hayatlara uzanır. Deniz’in ölümünün ardından kalbi sevdiği adam Özgür’e nakledilir. Kayıp ve suçlulukla içine kapanan Özgür\, Mavi’nin organ bağışına dikkat çekmek için düzenlediği sosyal sorumluluk projesi sayesinde Mavi ile tanışır\; ikili\, geçmişlerindeki bağdan habersizdir.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/281\n🔗 Detay: https://www.paribucineverse.com/romantik-filmleri/ask-tesadufleri-sever-3-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~a8e207b6-7af7-4729-8bc1-1e9840ff8bcf
-SUMMARY:Aşk Tesadüfleri Sever 3
-UID:53f6e6f1-18fe-4291-b48a-ef0f592e9a41@53f6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Macera\n📄 Özet: Ailesini yok eden komploculara karşı başlattığı intikam savaşında Chani ve Fremen'lerle birleşen Paul Atreides'in yolculuğu anlatan Dune: Part Two'da\, Paul hayatının aşkıyla\, bilinen evrenin kaderi arasında bir seçim yapma durumunda kalırken\, yalnızca kendisinin öngörebileceği korkunç bir geleceği engellemeye çalışır.\n▶️ Fragman: https://cdn.marsgate.com.tr/12340\n🔗 Detay: https://www.paribucineverse.com/macera-filmleri/dune-col-gezegeni-bolum-iki-2026-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~543df4a3-2f79-4529-9978-2e7bba7f1267
-SUMMARY:Dune: Çöl Gezegeni Bölüm İki
-UID:fef8fb91-c902-4e42-a980-08ea03004121@fef8.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270122
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: Daha önce Jumanji'nin tehlikeli ormanlarından ve tuzaklarından kaçmayı başaran kahramanlarımız\, sevilen serinin bu heyecan dolu devam halkasında çok daha büyük bir tehditle yüzleşiyor. Bu kez oyun kontrolden çıkıyor: Ekip Jumanji konsolundan kurtulmayı başarsa da\, oyunun kaosu bu defa doğrudan dünyaya yayılıyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/319\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/jumanji-buyuk-kacis-filmi-izle
-SUMMARY:Jumanji: Büyük Kaçış
-UID:fa8f7346-b5fb-499a-a8e8-1b26a184a70c@fa8f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Komedi\n📄 Özet: Ata Demirer'in başrolde olduğu film\, yolları birbiriyle kesişen karakterlerin yaşadığı olaylar silsilesini anlatıyor.\n▶️ Fragman: https://cdn-web.marsgate.tr/video/308\n🔗 Detay: https://www.paribucineverse.com/komedi-filmleri/pervaneler-filmi-izle
-SUMMARY:Pervaneler
-UID:96fe49fd-c65d-40de-b83f-64aeba46a64f@96fe.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Komedi\n📄 Özet: Kırk yaşındaki gangster Hadoota\, kaçırdığı bir tanığın yerini unutunca çareyi hipnoz terapistinde arar. Zihninin derinliklerindeki bu kayıp bilgiye ulaşmak için çıktığı yolculuk\, onu yalnızca eski düşmanları ve geçmişiyle değil\, asıl kendisiyle yüzleşmeye zorlayacaktır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/278\n🔗 Detay: https://www.paribucineverse.com/komedi-filmleri/hik%C3%A2ye-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~cc1caf87-43d3-4918-963a-9845b2de8f8b
-SUMMARY:Hikâye
-UID:6b39656f-2523-47f2-9c71-2cf916c54509@6b39.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270115
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: Geçmişte devlet adına gizli operasyonlar yürüten Adam Clay\, önceki filmde yaşananların ardından aranan bir adama dönüşmüştür. Ancak kendisine yapılanların hesabını sormaktan vazgeçmeyen Clay\, bu kez eskiden bağlı olduğu Beekeeper örgütünün tehlikeli planlarıyla karşı karşıya kalır. Örgütün Amerikan yönetimini ele geçirmeye yönelik girişimleri\, Clay’i yeniden harekete geçmeye zorlar. Bir zamanlar parçası olduğu yapıyı durdurmaya çalışan eski ajan\, kendisini çok daha büyük bir komplonun ve ölümcül bir mücadelenin içinde bulur.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/262\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/arici-olum-kovani-2-filmi-izle
-SUMMARY:Arıcı: Ölüm Kovanı 2
-UID:1517efea-0888-41ae-b9f4-359375a3e737@1517.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Film\, kadim bir asanın büyüsünü uyandırıp görünmezlik yeteneğini kaybeden yaramaz ev cini Finnik ile onu görebilen tek insan olan arkadaşı Christine’in\, tehlikeye düşen tüm ev cinlerini kurtarmak için engellerle dolu heyecanlı bir yolculuğa çıkmalarını konu ediniyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/304\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/finnik-gorunmezlik-macerasi-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~f75e424a-721f-4328-9108-a237b03fe6a5
-SUMMARY:Finnik: Görünmezlik Macerası
-UID:1aaff9a8-3b11-4232-b3ab-893e117c0cf1@1aaf.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Fantastik\n📄 Özet: Deniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir Balıkçı Kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın\, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle\, muhafazakâr kasabada\, bu alışılmadık aşk büyük bir öfke\, kıskançlık ve kaos dalgasını tetikler.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/204\n🔗 Detay: https://www.paribucineverse.com/fantastik-filmleri/ideal-koca-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~a9e2883b-74a1-4471-8480-89fd97676b86
-SUMMARY:İdeal Koca
-UID:b5910133-c1fe-40c5-acdd-d2de00d80c0b@b591.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Fevri ve kurallara meydan okuyan genç kız Billie\, yanlışlıkla içindeki gizemli sihirli güçleri serbest bıraktığında\, sıradan banliyö hayatından kopup kendisini Hexe adındaki gizemli ve büyülü bir diyarda buluyor. Billie\, bu yeni dünyada sihirli tüy kalem Ms. Quill ve canlı günlük Elias Quire tarafından karşılanıyor. Bu macera dolu yolculuk ilerledikçe Billie\, cadılar dünyasını sonsuza dek değiştirebilecek aile sırlarını keşfetmeye başlıyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/237\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/hexe-sihir-kralligi-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~e48fa1b4-997a-4201-afdc-5247694c3470
-SUMMARY:Hexe: Sihir Krallığı
-UID:5b12b999-f50b-44bb-8514-cbe52ec661f1@5b12.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Dram\n📄 Özet: Jessie\, annesi ve kız kardeşi ile birlikte tatile çıkmak üzeredir ama öncesinde sevgilisi Lux ile buluşmak için gizlice evden kaçar. Gün doğumunu izlemek için yüksek bir binanın tepesine çıkarlar\, Lux burada uyuyakaldığı sırada Jessie yanlışlıkla düşer ve hayatını kaybeder. Bu kayıptan sonra annesi Ella ve kardeşi Melli zor da olsa hayatlarına devam ederler\, ta ki Lux yeniden hayatlarına girene kadar.\n▶️ Fragman: Fragman bağlantısı yok\n🔗 Detay: https://www.paribucineverse.com/dram-filmleri/her-defa-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~2ce63629-2a89-4d36-b39a-0b3c5c1b485d
-SUMMARY:Her Defa
-UID:8b68d7e9-d905-4cdc-ae46-0b8bbbaa8f53@8b68.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Çiftlikte hayvanlara şaka yapmayı seven Nils\, bir gün karşısına çıkan bir cüce yüzünden parmak boyuna küçülür. Bu yeni dünyada hayvanların dilini anlayabilen Nils’in yolu\, yaban kazlarıyla kuzeye uçmayı hayal eden beyaz çiftlik kazı Morten’la kesişir. Nils eski hâline dönmek\, Morten ise sürüye katılmak ister. Birlikte havalanırlar. Akka’nın önderliğindeki sürüyle orman göllerinden sarp kıyılara\, oradan gece yarısı canlanan bir liman müzesine uzanan yolculukta\, peşlerindeki tilki Smirre’yi atlatmaları gerekir. Bir orman yangını kasabayı tehdit ettiğinde Nils ile Morten\, yol boyunca öğrendiklerini kasabalıları güvenli bir yere ulaştırmak için kullanır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/299\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/nils-ve-ucan-kaz-bulutlarin-otesinde-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~33459b23-3821-4654-b2fd-e25de0ff0800
-SUMMARY:Nils ve Uçan Kaz: Bulutların Ötesinde
-UID:c3a9df6b-0e93-407f-ab0f-9df2746402ea@c3a9.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261023
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Yaşadıkları apartmandaki boş ve kimsesiz daireye pasta götürmek amacıyla giren Gupi ve arkadaşları\, odadaki bir dolabın içinden geçerek kendilerini karanlık\, mutsuz ve farklı bir boyutta bulurlar. Bu yeni dünya\, hüznü tüm diyara yayılmış olan Gülmeyen Kral'ın sarayına ev sahipliği yapmaktadır. Kralın hiç gülmemesi nedeniyle o boyutta yaşayan tüm halkın da neşesini kaybettiğini fark eden karakterler\, hükümdarı güldürebilmek ve krallığa tekrar mutluluk getirebilmek amacıyla çeşitli yöntemler denemeye başlarlar.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/295\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/gupi-ve-gulmeyen-kral-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~859ac752-d81b-4935-bf4a-c72a316f935e
-SUMMARY:Gupi ve Gülmeyen Kral
-UID:7cdc7192-0731-4fc9-9457-c65339be761b@7cdc.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261225
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Tayfa’nın önünde büyük bir görev var: Binlerce yıl önce atılmı�� Gordion Düğümü’nü çözmek ve Midas’ın sırrını korumak. Bu görevi yerine getirmek için kabartmaların\, sembollerin ve geçmişten gelen izlerin ne anlattığını keşfetmeleri gerekiyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/272\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/rafadan-tayfa-gordion-2026-filmi-izle
-SUMMARY:Rafadan Tayfa: Gordion
-UID:dccb3ab4-289f-47e6-b8a9-4517dfe8256e@dccb.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Macera\n📄 Özet: Hikâye\, 50. Açlık Oyunları olarak da bilinen İkinci Çeyrek Asır Oyunları’nın kura çekimi sabahında başlıyor. Bu kez hikâyenin merkezinde\, ilerleyen yıllarda Katniss Everdeen’in akıl hocası olarak tanıyacağımız Haymitch Abernathy bulunuyor. Genç Haymitch’in hayatta kalma mücadelesi\, Panem’in acımasız düzenine karşı yükselen\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/268\n🔗 Detay: https://www.paribucineverse.com/macera-filmleri/aclik-oyunlari-hasatta-gundogumu-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~09ce0d81-affc-4751-94e1-ba7619bf3bd0
-SUMMARY:Açlık Oyunları: Hasatta Gündoğumu
-UID:d14f6bbe-cf7f-4a67-871d-f6ad9887f421@d14f.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261023
 CATEGORIES:Vizyondaki Film
 DESCRIPTION:🎬 Tür: Korku\n📄 Özet: Genç ve hırslı bir aktör olan Matt Hagen\, Hollywood’un zirvesine tırmanırken yaşadığı trajik olaylar sonrası kendini geri dönülemez bir fiziksel ve ruhsal değişimin içinde bulur. Kendi kimliğini ve insanlığını adım adım yitiren Hagen’ın yolculuğu\, bilimsel hırsın karanlık yüzüyle birleşerek dehşet verici bir intikam hikayesine dönüşür.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/290\n🔗 Detay: https://www.paribucineverse.com/korku-filmleri/clayface-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~f2fb09ab-2606-49f6-b022-e35d13a739d4
 SUMMARY:Clayface
-UID:0a21f2a0-5b69-48a0-bf87-a882c2ace8b5@0a21.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Suç\n📄 Özet: 1870’lerin çalkantılı Montana’sında Isaac Broadway\, işlemediğini söylediği bir suçtan dolayı idam edilmeden önce uzun zamandır görüşmediği oğlu Henry’den kendisini tuzağa düşüren adamı bulup öldürmesini ister. Babasının son arzusunu yerine getirmek için Trinity kasabasına giden Henry\, burada babasının geçmişinin sandığından çok daha karmaşık olduğunu keşfeder. Kendini kasabanın düzenini korumaya çalışan Şerif Gabriel Dove ile geçmişten kalan hesapları kapatmaya kararlı gizemli St. Christopher arasında bulan Henry\, gömülü sırlar ve kayıp bir servet uğruna başlayan çatışmanın ortasında kime güveneceğine ve ailesinden kalan mirasın gerçekte ne anlama geldiğine karar vermek zorunda kalır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/313\n🔗 Detay: https://www.paribucineverse.com/suc-filmleri/gunahk%C3%A2r-uclu-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~a64eaa60-48dd-407e-b327-50eabb22421e
-SUMMARY:Günahkâr Üçlü
-UID:f9473bae-b145-47e3-8b8b-ed19cc8ed26b@f947.org
+UID:090638a5-b8df-495c-9e8f-47a0b6c090ea@0906.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261113
 CATEGORIES:Vizyondaki Film
 DESCRIPTION:🎬 Tür: Komedi\n📄 Özet: Filmde Mahsun Karaca\, işgüzar avukat Mahsun karakterine hayat veriyor. Eniştesi Sabri’nin aklına uyup internete reklam veren Mahsun\, paralı ve saygın müşterilerin kapısını çalmasını beklerken yolu yeraltı dünyasının tehlikeli isimlerinden\, Levent Ülgen’in canlandırdığı\, Mümin ile kesişiyor. Sıfırı tüketen ve iki sadık adamı dışında kimsesi kalmayan Mümin\, ev hapsi cezasıyla kurtulunca gidecek bir yeri olmadığı için Mahsun’un başına kalıyor. Bir anda kendisini hiç bilmediği tehlikeli bir dünyanın ortasında bulan Mahsun’un artık iki büyük derdi vardır: Mümin’den kurtulmak ve onun yüzünden tehlikeye giren kariyerini yeniden rayına oturtmak...\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/250\n🔗 Detay: https://www.paribucineverse.com/komedi-filmleri/av-mahsun-karaca-ben-sana-inaniyorum-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~19468e9c-6a7b-4887-91bb-a7c4545b2f0b
 SUMMARY:Av. Mahsun: Ben Sana İnanıyorum
-UID:3a0a0849-309e-4137-b81c-9ea7c769fe12@3a0a.org
+UID:403d13dc-ea82-4277-ad11-e68eabf51d48@403d.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Korku\n📄 Özet: 1305 İngiltere’sinde yaşayan dilsiz bir köylü\, çocukluğundan taşıdığı travmalara rağmen ailesiyle sakin bir yaşam sürmeye çalışır. Ancak her dolunayda kana susamış bir kurt adama dönüşmesine neden olan laneti\, hayatını giderek daha büyük bir tehdide sürükler. Kralın emriyle bölgedeki kurtları avlamak üzere bir grubun köye gelmesi ve onu da aralarına katılmaya zorlamasıyla sırrını saklamak giderek güçleşir. İçindeki karanlıkla mücadele eden adam\, hem ailesinin geleceğini hem de kendi ruhunu kurtarmanın bir yolunu bulmak zorundadır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/252\n🔗 Detay: https://www.paribucineverse.com/korku-filmleri/werwulf-filmi-izle
-SUMMARY:Werwulf
-UID:d25d9b7e-1e4f-45f5-a286-620e71f07ceb@d25d.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: “Avengers: Doomsday”de\, üç farklı evrenden sevilen kahramanlar ölümcül bir çarpışmaya sürüklenecek ve daha önce hiç karşılaşmadıkları büyüklükte varoluşsal bir tehditle yüzleşecekler.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/181\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/avengers-doomsday-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~bd994021-eb4c-4db2-ae10-7cc7f14d5689
-SUMMARY:Avengers: Doomsday
-UID:8c0435ab-d0e6-4069-8cee-128231fdba33@8c04.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
+DTSTART;VALUE=DATE:20261023
 CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Uzay gemisiyle yolculuğa çıkan üç kardeş\, kazara girdikleri solucan deliğiyle 622 senesine ışınlanır. Uçan patenler\, haydutlar\, çöl aslanları ve kartallar arasında kalan kardeşler\, sizce Peygamberimizi (s.a.v.) görebilecek mi?\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/189\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/622-evrenin-merkezine-yolculuk-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~ae2ac3c5-0cf9-4803-b3d1-3e7eff21194b
-SUMMARY:6.2.2. Evrenin Merkezine Yolculuk
-UID:3087b8e6-c47d-435f-875e-e4daa7e1e99b@3087.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Bilim Kurgu\n📄 Özet: Dune: Çöl Gezegeni Bölüm Üç\, Paul Atreides'in İmparatorluk'u kontrol altına almasının üzerinden neredeyse 20 yıl sonrasında geçiyor. Artık acımasız bir İmparator olan Paul\, eski müttefiklerin geri dönmesi\, korkutucu yeni tehditlerin ortaya çıkması ve her gölgede ihanetin pusuya yatmasıyla birlikte\, saltanatının sonuçlarıyla yüzleşmek zorunda. İmparatorluğun çöküşüne dair imgeler ve uzun zamandır kaybettiği aşkının yeniden ortaya çıkışıyla rahatsız olan Paul\, Chani'nin bu gelişen gizemin merkezinde olduğu geniş kapsamlı bir komplonun içine çekiliyor. İsyan büyürken ve düşmanlar yaklaşırken\, Paul gerçek gücün bedeliyle ve en çok sevdiği kişilerin kaderiyle yüzleşmek zorunda.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/182\n🔗 Detay: https://www.paribucineverse.com/bilim-kurgu-filmleri/dune-col-gezegeni-bolum-uc-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~19444ca3-1e26-499a-aa85-8d872a515bfd
-SUMMARY:Dune: Çöl Gezegeni Bölüm Üç
-UID:86c69143-6fab-40c6-8547-df59ec9d36da@86c6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: Uzak bir gelecekte geçen "Dune"\, ailesi çöl gezegeni Arrakis’in kontrolüne sahip olan Paul Atreides’in hikayesini anlatıyor. Galaksinin farklı noktalarındaki gezegenler\, rakip feodal aileler tarafından yönetilmektedir. Çok değerli bir kaynağın tek üreticisi olan çöl gezegeni Arrakis'in kontrolü asil aileler arasında son derece talep görmektedir. "Baharat" adı verilen bu kaynak\, yüksek bilinç ve uzun bir yaşam süresi sunarken\, beraberinde çok ciddi yan etkileri de getirmektedir. Ayrıca yıldızlararası yollarda gezinmeye yardımcı olan kaynak da bu "baharat"tır. Bu kaynağı elde etmek isteyen feodal rakiplerden Harkonen ailesi tarafından Paul ve ailesine tuzak kurulur. Bu tuzağın sonucunda Paul'un ailesi darmadağın olarak firari hale gelir. Paul\, ailesinin Arrakis kontrolünü yeniden kazanması için bir isyan başlatırken\, tüm evrenin seyrini değiştirebilme ihtimalini yakalayacaktır.\n▶️ Fragman: https://cdn.marsgate.com.tr/11396\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/dune-col-gezegeni-2026-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~d68ecaa3-4c9d-4b44-9663-296206d61d85
-SUMMARY:Dune: Çöl Gezegeni
-UID:0b0e1433-35ee-4b8d-bbc0-26fe46ff1b24@0b0e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Dram\n📄 Özet: Bir mezuniyet partisinde tanışan Farasha ve Faris\, ilk görüşte birbirlerine aşık olur\; ancak ayrılıkları da bir o kadar hızlı olacaktır. Farasha\, sevdiği adamla yeniden bir araya gelebilmek için ölümle yaşam arasındaki sınırları aşmaya çalışırken\, ikiliyi 40 gecelik büyülü bir yolculuk beklemektedir.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/311\n🔗 Detay: https://www.paribucineverse.com/dram-filmleri/hayalet-sarkisi-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~943f9b7f-b929-40b8-9689-c5fa921510ec
-SUMMARY:Hayalet Şarkısı
-UID:844c1e73-8073-43d4-97c6-54be6ea9a629@844c.org
+DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Yaşadıkları apartmandaki boş ve kimsesiz daireye pasta götürmek amacıyla giren Gupi ve arkadaşları\, odadaki bir dolabın içinden geçerek kendilerini karanlık\, mutsuz ve farklı bir boyutta bulurlar. Bu yeni dünya\, hüznü tüm diyara yayılmış olan Gülmeyen Kral'ın sarayına ev sahipliği yapmaktadır. Kralın hiç gülmemesi nedeniyle o boyutta yaşayan tüm halkın da neşesini kaybettiğini fark eden karakterler\, hükümdarı güldürebilmek ve krallığa tekrar mutluluk getirebilmek amacıyla çeşitli yöntemler denemeye başlarlar.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/295\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/gupi-ve-gulmeyen-kral-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~859ac752-d81b-4935-bf4a-c72a316f935e
+SUMMARY:Gupi ve Gülmeyen Kral
+UID:20ed3033-d69e-4604-a867-5b37f1824266@20ed.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270115
 CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Okulda akran zorbalığına uğrayan yalnız bir çocuk\, eski bir kazı alanında keşfettiği gizli bir kütüphanede bulduğu sihirli kitap sayesinde kendini 1001 Gece Masalları’nın büyülü dünyasında bulur. Güçlü olmayı ve sorunlarından kurtulmayı arzulayan çocuk\, bu gizemli diyarda efsanevi bir gücün peşine düşerken masalların dengesini de tehlikeye atar.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/249\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/kral-sakir-1001-gece-filmi-izle
-SUMMARY:Kral Şakir: 1001 Gece
-UID:4090f077-cc02-43d5-a261-96b14fbea516@4090.org
+DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: Geçmişte devlet adına gizli operasyonlar yürüten Adam Clay\, önceki filmde yaşananların ardından aranan bir adama dönüşmüştür. Ancak kendisine yapılanların hesabını sormaktan vazgeçmeyen Clay\, bu kez eskiden bağlı olduğu Beekeeper örgütünün tehlikeli planlarıyla karşı karşıya kalır. Örgütün Amerikan yönetimini ele geçirmeye yönelik girişimleri\, Clay’i yeniden harekete geçmeye zorlar. Bir zamanlar parçası olduğu yapıyı durdurmaya çalışan eski ajan\, kendisini çok daha büyük bir komplonun ve ölümcül bir mücadelenin içinde bulur.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/262\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/arici-olum-kovani-2-filmi-izle
+SUMMARY:Arıcı: Ölüm Kovanı 2
+UID:8da83d3b-5d68-4a9c-b2d6-d29f9dc25a89@8da8.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Romantik\n📄 Özet: Temiz yüzlü bir genç olan Elliot ünlü\, ikonik ve provokatif sanatçı Erika Tracy’nin yanında işe başladığında hayalleri gerçek olur. Erika\, Elliot’ı sanat hayatında bir ilham perisi gibi kullanmaya başlar. Ancak çok geçmeden Elliot kendisini boyunu aşan bir maceranın içinde bulur. Erika’nın sunduğu dünyada tutku\, güç ve ihanetin yanı sıra cinayet de vardır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/211\n🔗 Detay: https://www.paribucineverse.com/romantik-filmleri/seni-istiyorum-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~ad86af5d-454c-4580-b842-b74d12723241
-SUMMARY:Seni İstiyorum
-UID:55b67ded-3563-4c87-9230-1681f5ba9d25@55b6.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Korku\n📄 Özet: Görünüşte neşeli olan bir televizyon programının içinde mahsur kalan çocuklar\, programın sevilen ama kötü niyetli sunucusu Buddy'nin uğursuz pençesinden kurtulmanın bir yolunu bulmak zorundadır. Buddy\, yıllardır oturma odalarına neşe ve hayat dersleri taşıyan\, parlak turuncu bir tek boynuzlu attır. Rengârenk televizyon şovunda bir grup çocuk günlerini şarkı söyleyerek\, dans ederek ve birbirlerine yardım ederek geçirirken Buddy de etrafına mutluluk saçar. Ancak çocuklardan birinin onunla oynamayı reddetmesiyle her şey değişir. Bu durumu kabullenemeyen Buddy'nin tepkisi\, kusursuz görünen bu renkli dünyanın ardındaki karanlığı ortaya çıkarmaya başlar.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/274\n🔗 Detay: https://www.paribucineverse.com/korku-filmleri/buddy-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~d28f3593-7b78-4de4-a62e-afe32eaa6e1a
-SUMMARY:Buddy
-UID:2ed1a2cb-a938-4d9f-8fc4-d0e3bdd5bfb5@2ed1.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260717
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: Homeros'un ünlü destanından uyarlanan film\, İthaka kralı Odisseus'un Truva Savaşı sonrası doğduğu topraklara dönüş yolunda yaşadığı maceraları konu ediniyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/124\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/the-odyssey-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~3f8609ac-3624-40cc-b715-2aab5ad4f799
-SUMMARY:The Odyssey
-UID:88eccf14-01ee-4989-be51-baf7ec9d8e3e@88ec.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Korku\n📄 Özet: 15 Mayıs 1962’de İstanbul 1. Sulh Ceza Mahkemesi\, içerdiği karanlık davetler ve okuyanların akli dengesini yitirmesine sebep olduğu iddialarıyla tartışılan Gizli İlimler Hazinesi kitabını yasakladı. Ancak eserin yazarı Türkiye'nin en büyük Havas alimi Mustafa İloğlu\, resmi kayıtların açıklayamadığı vakaları Anadolu'yu gezerek arşivlemeye devam etti. Tasallut\, bu mühürlü arşivden gün yüzüne çıkan 4 numaralı vaka dosyasını aralıyor. Ücra bir köy evinde\, İloğlu'nun yasaklı kitabından koparılan bir "Cin Daveti" sayfası\, okunan tılsımlarla ocağa kadim bir ifrit taifesini tasallut eder. Vakayı çözmek için eve adım atan İloğlu\, karşısındaki iblisin bizzat kendi yazdığı satırların gücüyle haneye çekildiğini fark eder. Kendi eserinin dönüştüğü bu lanetle yüzleşen alimin\, hane halkını kurtarmak için kendi kitabından çıkan şeytanla savaşması gerekecektir.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/266\n🔗 Detay: https://www.paribucineverse.com/korku-filmleri/tasallut-iloglu-vakalari-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~a395fbd3-e6a1-49a7-ade5-aa8ec6c9cc49
-SUMMARY:Tasallut: İloğlu Vakaları
-UID:0f006093-835d-4dd4-b74e-f52aeb6ae1bf@0f00.org
+DTSTART;VALUE=DATE:20261225
+CATEGORIES:Gelecek Film
+DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Tayfa’nın önünde büyük bir görev var: Binlerce yıl önce atılmı�� Gordion Düğümü’nü çözmek ve Midas’ın sırrını korumak. Bu görevi yerine getirmek için kabartmaların\, sembollerin ve geçmişten gelen izlerin ne anlattığını keşfetmeleri gerekiyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/272\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/rafadan-tayfa-gordion-2026-filmi-izle
+SUMMARY:Rafadan Tayfa: Gordion
+UID:bd22dafe-e1e5-472d-a4a3-4c08298fa2e7@bd22.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261225
 CATEGORIES:Gelecek Film
 DESCRIPTION:🎬 Tür: Korku\n📄 Özet: Kadir’in şüpheli ölümü\, oğlu Ali’yi yıllar sonra memleketine geri getirir ancak Ali\, eşi İnci ve baldızı Sevgi ile birlikte kaldıkları evde yaşanan açıklanamaz olaylarla\, babasının ölümünün göründüğünden çok daha karanlık bir sırrı sakladığını fark eder. Kadir’in bilinmeyen varlıklarla kurduğu bağ\, geçmişten bugüne uzanan korkunç bir lanetin kapısını aralamıştır. Aile\, giderek güçlenen paranormal olayların ortasında kalırken\, onları bu karanlıktan kurtarabilecek tek ipucu Kadir’in ardında bıraktığı gizemli günlükte saklıdır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/312\n🔗 Detay: https://www.paribucineverse.com/korku-filmleri/tebbet-carpilma-filmi-izle
 SUMMARY:Tebbet: Çarpılma
-UID:5c5a4fcb-f075-4bd3-89a4-daadf2e4615c@5c5a.org
+UID:b9a4d5b3-f7de-42cf-bc6d-c9f3e09eb00c@b9a4.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Çiftlikte hayvanlara şaka yapmayı seven Nils\, bir gün karşısına çıkan bir cüce yüzünden parmak boyuna küçülür. Bu yeni dünyada hayvanların dilini anlayabilen Nils’in yolu\, yaban kazlarıyla kuzeye uçmayı hayal eden beyaz çiftlik kazı Morten’la kesişir. Nils eski hâline dönmek\, Morten ise sürüye katılmak ister. Birlikte havalanırlar. Akka’nın önderliğindeki sürüyle orman göllerinden sarp kıyılara\, oradan gece yarısı canlanan bir liman müzesine uzanan yolculukta\, peşlerindeki tilki Smirre’yi atlatmaları gerekir. Bir orman yangını kasabayı tehdit ettiğinde Nils ile Morten\, yol boyunca öğrendiklerini kasabalıları güvenli bir yere ulaştırmak için kullanır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/299\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/nils-ve-ucan-kaz-bulutlarin-otesinde-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~33459b23-3821-4654-b2fd-e25de0ff0800
+SUMMARY:Nils ve Uçan Kaz: Bulutların Ötesinde
+UID:78575e39-a5af-47d1-969c-e43b5606b3c5@7857.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261211
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Film\, kadim bir asanın büyüsünü uyandırıp görünmezlik yeteneğini kaybeden yaramaz ev cini Finnik ile onu görebilen tek insan olan arkadaşı Christine’in\, tehlikeye düşen tüm ev cinlerini kurtarmak için engellerle dolu heyecanlı bir yolculuğa çıkmalarını konu ediniyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/304\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/finnik-gorunmezlik-macerasi-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~f75e424a-721f-4328-9108-a237b03fe6a5
+SUMMARY:Finnik: Görünmezlik Macerası
+UID:bb081020-f636-4586-8783-65534a982955@bb08.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261113
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Uzay gemisiyle yolculuğa çıkan üç kardeş\, kazara girdikleri solucan deliğiyle 622 senesine ışınlanır. Uçan patenler\, haydutlar\, çöl aslanları ve kartallar arasında kalan kardeşler\, sizce Peygamberimizi (s.a.v.) görebilecek mi?\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/189\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/622-evrenin-merkezine-yolculuk-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~ae2ac3c5-0cf9-4803-b3d1-3e7eff21194b
+SUMMARY:6.2.2. Evrenin Merkezine Yolculuk
+UID:6bfb246f-027d-4786-8f84-de44e927e3de@6bfb.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270101
 CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: İstanbul’un yeraltı dünyasına yıllardır yön veren Büyük Masa\, yeni nesil mafyaya karşı Cerrahpaşalı’yı yeniden aralarına çekmek ister. Cerrahpaşalı\, kendisini İstanbul’un kaderini belirleyecek büyük bir güç sava��ının içinde bulur.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/320\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/cerrahpasalilar-filmi-izle
-SUMMARY:Cerrahpaşalılar
-UID:badcb9f9-c17f-4f5e-a1b9-b61dc44bf135@badc.org
+DESCRIPTION:🎬 Tür: Korku\n📄 Özet: 1305 İngiltere’sinde yaşayan dilsiz bir köylü\, çocukluğundan taşıdığı travmalara rağmen ailesiyle sakin bir yaşam sürmeye çalışır. Ancak her dolunayda kana susamış bir kurt adama dönüşmesine neden olan laneti\, hayatını giderek daha büyük bir tehdide sürükler. Kralın emriyle bölgedeki kurtları avlamak üzere bir grubun köye gelmesi ve onu da aralarına katılmaya zorlamasıyla sırrını saklamak giderek güçleşir. İçindeki karanlıkla mücadele eden adam\, hem ailesinin geleceğini hem de kendi ruhunu kurtarmanın bir yolunu bulmak zorundadır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/252\n🔗 Detay: https://www.paribucineverse.com/korku-filmleri/werwulf-filmi-izle
+SUMMARY:Werwulf
+UID:8203db12-55fb-4653-81a8-c6ca64f6ed94@8203.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270108
-CATEGORIES:Gelecek Film
-DESCRIPTION:🎬 Tür: Dram\n📄 Özet: Film müzikleri bestelemek üzere kariyerinde yepyeni bir sayfa açarak Los Angeles'a dönen dünyaca ünlü\, yetenekli ve üretken çellist Alex Serian'ın hikayesini merkezine alıyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/264\n🔗 Detay: https://www.paribucineverse.com/dram-filmleri/behemoth-filmi-izle
-SUMMARY:Behemoth!
-UID:11dfd511-4bd5-4353-a605-64f804fd6c33@11df.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20261127
 CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Fantastik\n📄 Özet: Sevdiklerinin hafızasından kendini gönüllü olarak silen Peter\, artık tamamen yalnız yaşayan bir yetişkin olarak\, adını bile bilmeyen bir New York sokaklarında suçla savaşmaktadır. Kendisini tamamen şehrini korumaya adamış ‘tam zamanlı’ bir Örümcek Adam olan Peter\, üzerindeki baskının tetiklediği şaşırtıcı bir fiziksel evrimle boğuşurken ortaya çıkan gizemli suç dalgası onu bugüne kadar karşılaştığı en güçlü tehditlerden biriyle karşı karşıya getirecek.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/300\n🔗 Detay: https://www.paribucineverse.com/fantastik-filmleri/orumcek-adam-yepyeni-bir-gun-2026-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~f0cc8a54-5f74-45f3-b422-409830794000
-SUMMARY:Örümcek-Adam: (Yepyeni) Bir Gün
-UID:cf19df54-8f3a-4fbd-bb86-9bf005db6961@cf19.org
+DESCRIPTION:🎬 Tür: Korku\n📄 Özet: 15 Mayıs 1962’de İstanbul 1. Sulh Ceza Mahkemesi\, içerdiği karanlık davetler ve okuyanların akli dengesini yitirmesine sebep olduğu iddialarıyla tartışılan Gizli İlimler Hazinesi kitabını yasakladı. Ancak eserin yazarı Türkiye'nin en büyük Havas alimi Mustafa İloğlu\, resmi kayıtların açıklayamadığı vakaları Anadolu'yu gezerek arşivlemeye devam etti. Tasallut\, bu mühürlü arşivden gün yüzüne çıkan 4 numaralı vaka dosyasını aralıyor. Ücra bir köy evinde\, İloğlu'nun yasaklı kitabından koparılan bir "Cin Daveti" sayfası\, okunan tılsımlarla ocağa kadim bir ifrit taifesini tasallut eder. Vakayı çözmek için eve adım atan İloğlu\, karşısındaki iblisin bizzat kendi yazdığı satırların gücüyle haneye çekildiğini fark eder. Kendi eserinin dönüştüğü bu lanetle yüzleşen alimin\, hane halkını kurtarmak için kendi kitabından çıkan şeytanla savaşması gerekecektir.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/266\n🔗 Detay: https://www.paribucineverse.com/korku-filmleri/tasallut-iloglu-vakalari-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~a395fbd3-e6a1-49a7-ade5-aa8ec6c9cc49
+SUMMARY:Tasallut: İloğlu Vakaları
+UID:6a41b9ad-f88e-4328-bce9-d8885bf4e829@6a41.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20261127
 CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Komedi\n📄 Özet: Türkiye'de tüm zamanların en çok izlenen filmlerinden biri olan Aile Arasında'nın devam filmi\, yıllar önce bir düğün telaşında karşı karşıya gelen iki ailenin kendilerini yeniden bir kaosun içerisinde bulmasını anlatıyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/267\n🔗 Detay: https://www.paribucineverse.com/komedi-filmleri/2-aile-arasinda-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~d9dbe302-7e3f-4f24-a5d2-0336b34e4839
-SUMMARY:2 Aile Arasında
-UID:607b50bf-f633-48ea-8a2a-297c02e5f6b7@607b.org
+DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Fevri ve kurallara meydan okuyan genç kız Billie\, yanlışlıkla içindeki gizemli sihirli güçleri serbest bıraktığında\, sıradan banliyö hayatından kopup kendisini Hexe adındaki gizemli ve büyülü bir diyarda buluyor. Billie\, bu yeni dünyada sihirli tüy kalem Ms. Quill ve canlı günlük Elias Quire tarafından karşılanıyor. Bu macera dolu yolculuk ilerledikçe Billie\, cadılar dünyasını sonsuza dek değiştirebilecek aile sırlarını keşfetmeye başlıyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/237\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/hexe-sihir-kralligi-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~e48fa1b4-997a-4201-afdc-5247694c3470
+SUMMARY:Hexe: Sihir Krallığı
+UID:5fbc33ab-5257-4e8b-93aa-eb7ec6a77646@5fbc.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270101
 CATEGORIES:Gelecek Film
 DESCRIPTION:🎬 Tür: Biyografi\n📄 Özet: Film\, müzisyen Kazım Koyuncu’nun Çernobil felaketinin gölgesinde geçen çocukluk yıllarından 90’ların politik gençlik hareketlerine\, ilk Lazca rock grubu Zuğaşi Berepe’nin kuruluşundan Gülbeyaz dizisiyle geniş kitlelere ulaşmasına ve erken yaşta aramızdan ayrılmasına uzanan yaşamını konu ediniyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/301\n🔗 Detay: https://www.paribucineverse.com/biyografi-filmleri/kazim-yarim-kalan-filmi-izle
 SUMMARY:Kazım: Yarım Kalan
-UID:9876403d-63e2-4b1e-8a3f-7d3e86784417@9876.org
+UID:d522b638-d052-4afc-8fe2-7112c18a518a@d522.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20270101
+CATEGORIES:Gelecek Film
+DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: İstanbul’un yeraltı dünyasına yıllardır yön veren Büyük Masa\, yeni nesil mafyaya karşı Cerrahpaşalı’yı yeniden aralarına çekmek ister. Cerrahpaşalı\, kendisini İstanbul’un kaderini belirleyecek büyük bir güç sava��ının içinde bulur.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/320\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/cerrahpasalilar-filmi-izle
+SUMMARY:Cerrahpaşalılar
+UID:01f50fb4-441f-47de-86be-c04b0451f2d1@01f5.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270115
+CATEGORIES:Gelecek Film
+DESCRIPTION:🎬 Tür: Animasyon\n📄 Özet: Okulda akran zorbalığına uğrayan yalnız bir çocuk\, eski bir kazı alanında keşfettiği gizli bir kütüphanede bulduğu sihirli kitap sayesinde kendini 1001 Gece Masalları’nın büyülü dünyasında bulur. Güçlü olmayı ve sorunlarından kurtulmayı arzulayan çocuk\, bu gizemli diyarda efsanevi bir gücün peşine düşerken masalların dengesini de tehlikeye atar.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/249\n🔗 Detay: https://www.paribucineverse.com/animasyon-filmleri/kral-sakir-1001-gece-filmi-izle
+SUMMARY:Kral Şakir: 1001 Gece
+UID:0dafc51b-ec5e-4a8b-a910-a0d850b8f08d@0daf.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
 CATEGORIES:Vizyondaki Film
-DESCRIPTION:🎬 Tür: Gerilim\n📄 Özet: Ege’nin küçük bir sahil kasabasında yaşayan yalnız balıkçı Kenan Yelkıran\, borçları nedeniyle teknesine el konulmasının ardından hayatını değiştirecek bir karar alır. Gecenin karanlığında teknesini geri alan Kenan\, ölümcül bir fırtınanın ortasında kaybolur. Herkes onun denizde hayatını kaybettiğini düşünürken Kenan\, iki ay sonra hiçbir şey hatırlamadan kasabasına geri döner. Ancak bu beklenmedik dönüş\, kasabada şüphe ve huzursuzluğu beraberinde getirir. Kasabanın geçmişine uzanan gizem\, antik bir mozaiğin restorasyonu üzerinde çalışan Özlem’in keşifleriyle farklı bir boyut kazanır. Kenan’ın zihnini ele geçiren antik çağların lanetli ruhları Menodora ve Phôsagora\, onu geçmişiyle yüzleşmeye sürükler. Kabuslar\, sanrılar ve parçalanan gerçeklik algısı arasında kendi bilinçaltına gömdüğü korkunç sırra yaklaşan Kenan\, kadim bir günah döngüsünü kırmak zorundadır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/314\n🔗 Detay: https://www.paribucineverse.com/gerilim-filmleri/kadim-mavi-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~18e6f113-3e56-4eb0-833a-22e568bc1a4e
-SUMMARY:Kadim Mavi
-UID:967ee94e-bbd4-49e1-bceb-3b25a43963dc@967e.org
+DESCRIPTION:🎬 Tür: Dram\n📄 Özet: Jessie\, annesi ve kız kardeşi ile birlikte tatile çıkmak üzeredir ama öncesinde sevgilisi Lux ile buluşmak için gizlice evden kaçar. Gün doğumunu izlemek için yüksek bir binanın tepesine çıkarlar\, Lux burada uyuyakaldığı sırada Jessie yanlışlıkla düşer ve hayatını kaybeder. Bu kayıptan sonra annesi Ella ve kardeşi Melli zor da olsa hayatlarına devam ederler\, ta ki Lux yeniden hayatlarına girene kadar.\n▶️ Fragman: Fragman bağlantısı yok\n🔗 Detay: https://www.paribucineverse.com/dram-filmleri/her-defa-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~2ce63629-2a89-4d36-b39a-0b3c5c1b485d
+SUMMARY:Her Defa
+UID:ded763f0-d252-4866-970b-6b818c30062e@ded7.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261127
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Fantastik\n📄 Özet: Deniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir Balıkçı Kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın\, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle\, muhafazakâr kasabada\, bu alışılmadık aşk büyük bir öfke\, kıskançlık ve kaos dalgasını tetikler.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/204\n🔗 Detay: https://www.paribucineverse.com/fantastik-filmleri/ideal-koca-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~a9e2883b-74a1-4471-8480-89fd97676b86
+SUMMARY:İdeal Koca
+UID:74f1549e-1748-41a1-a61e-f275125a97d5@74f1.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+CATEGORIES:Gelecek Film
+DESCRIPTION:🎬 Tür: Komedi\n📄 Özet: Ata Demirer'in başrolde olduğu film\, yolları birbiriyle kesişen karakterlerin yaşadığı olaylar silsilesini anlatıyor.\n▶️ Fragman: https://cdn-web.marsgate.tr/video/308\n🔗 Detay: https://www.paribucineverse.com/komedi-filmleri/pervaneler-filmi-izle
+SUMMARY:Pervaneler
+UID:8aa4d543-e19e-4bc5-95ec-679d82ee4316@8aa4.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270122
+CATEGORIES:Gelecek Film
+DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: Daha önce Jumanji'nin tehlikeli ormanlarından ve tuzaklarından kaçmayı başaran kahramanlarımız\, sevilen serinin bu heyecan dolu devam halkasında çok daha büyük bir tehditle yüzleşiyor. Bu kez oyun kontrolden çıkıyor: Ekip Jumanji konsolundan kurtulmayı başarsa da\, oyunun kaosu bu defa doğrudan dünyaya yayılıyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/319\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/jumanji-buyuk-kacis-filmi-izle
+SUMMARY:Jumanji: Büyük Kaçış
+UID:3dd23c01-95de-452e-a0a9-af25f0150ac9@3dd2.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Komedi\n📄 Özet: Türkiye'de tüm zamanların en çok izlenen filmlerinden biri olan Aile Arasında'nın devam filmi\, yıllar önce bir düğün telaşında karşı karşıya gelen iki ailenin kendilerini yeniden bir kaosun içerisinde bulmasını anlatıyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/267\n🔗 Detay: https://www.paribucineverse.com/komedi-filmleri/2-aile-arasinda-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~d9dbe302-7e3f-4f24-a5d2-0336b34e4839
+SUMMARY:2 Aile Arasında
+UID:5efc8de1-265e-452f-837e-171544de2a3d@5efc.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261120
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Macera\n📄 Özet: Hikâye\, 50. Açlık Oyunları olarak da bilinen İkinci Çeyrek Asır Oyunları’nın kura çekimi sabahında başlıyor. Bu kez hikâyenin merkezinde\, ilerleyen yıllarda Katniss Everdeen’in akıl hocası olarak tanıyacağımız Haymitch Abernathy bulunuyor. Genç Haymitch’in hayatta kalma mücadelesi\, Panem’in acımasız düzenine karşı yükselen\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/268\n🔗 Detay: https://www.paribucineverse.com/macera-filmleri/aclik-oyunlari-hasatta-gundogumu-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~09ce0d81-affc-4751-94e1-ba7619bf3bd0
+SUMMARY:Açlık Oyunları: Hasatta Gündoğumu
+UID:fecdd35f-8281-4365-8e6c-d807b5966d7e@fecd.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270108
+CATEGORIES:Gelecek Film
+DESCRIPTION:🎬 Tür: Dram\n📄 Özet: Film müzikleri bestelemek üzere kariyerinde yepyeni bir sayfa açarak Los Angeles'a dönen dünyaca ünlü\, yetenekli ve üretken çellist Alex Serian'ın hikayesini merkezine alıyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/264\n🔗 Detay: https://www.paribucineverse.com/dram-filmleri/behemoth-filmi-izle
+SUMMARY:Behemoth!
+UID:f441a160-1689-4d89-8303-b15eb5471eb8@f441.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261120
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Romantik\n📄 Özet: Üç kuşağa yayılan görünmez bir bağ\, yıllar sonra organ bağışı projesinde yolları kesişen Özgür ve Mavi’yi ortak geçmişlerinden habersiz biçimde bir araya getirir. 1960’ların Ankara’sında bir çocuğun annesinden kalan kutuyu bir kız çocuğuna vermesiyle başlayan bağ\, kutunun yıllar boyunca el değiştirmesiyle farklı hayatlara uzanır. Deniz’in ölümünün ardından kalbi sevdiği adam Özgür’e nakledilir. Kayıp ve suçlulukla içine kapanan Özgür\, Mavi’nin organ bağışına dikkat çekmek için düzenlediği sosyal sorumluluk projesi sayesinde Mavi ile tanışır\; ikili\, geçmişlerindeki bağdan habersizdir.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/281\n🔗 Detay: https://www.paribucineverse.com/romantik-filmleri/ask-tesadufleri-sever-3-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~a8e207b6-7af7-4729-8bc1-1e9840ff8bcf
+SUMMARY:Aşk Tesadüfleri Sever 3
+UID:e4b0b7ee-cd76-41bc-bb63-45936396e3c6@e4b0.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Bilim Kurgu\n📄 Özet: Dune: Çöl Gezegeni Bölüm Üç\, Paul Atreides'in İmparatorluk'u kontrol altına almasının üzerinden neredeyse 20 yıl sonrasında geçiyor. Artık acımasız bir İmparator olan Paul\, eski müttefiklerin geri dönmesi\, korkutucu yeni tehditlerin ortaya çıkması ve her gölgede ihanetin pusuya yatmasıyla birlikte\, saltanatının sonuçlarıyla yüzleşmek zorunda. İmparatorluğun çöküşüne dair imgeler ve uzun zamandır kaybettiği aşkının yeniden ortaya çıkışıyla rahatsız olan Paul\, Chani'nin bu gelişen gizemin merkezinde olduğu geniş kapsamlı bir komplonun içine çekiliyor. İsyan büyürken ve düşmanlar yaklaşırken\, Paul gerçek gücün bedeliyle ve en çok sevdiği kişilerin kaderiyle yüzleşmek zorunda.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/182\n🔗 Detay: https://www.paribucineverse.com/bilim-kurgu-filmleri/dune-col-gezegeni-bolum-uc-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~19444ca3-1e26-499a-aa85-8d872a515bfd
+SUMMARY:Dune: Çöl Gezegeni Bölüm Üç
+UID:2afa57c7-9568-4f18-9001-f53c38683166@2afa.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261127
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Komedi\n📄 Özet: Kırk yaşındaki gangster Hadoota\, kaçırdığı bir tanığın yerini unutunca çareyi hipnoz terapistinde arar. Zihninin derinliklerindeki bu kayıp bilgiye ulaşmak için çıktığı yolculuk\, onu yalnızca eski düşmanları ve geçmişiyle değil\, asıl kendisiyle yüzleşmeye zorlayacaktır.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/278\n🔗 Detay: https://www.paribucineverse.com/komedi-filmleri/hik%C3%A2ye-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~cc1caf87-43d3-4918-963a-9845b2de8f8b
+SUMMARY:Hikâye
+UID:d39fa177-2227-4c55-8aff-196cf3841b20@d39f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20260717
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: Homeros'un ünlü destanından uyarlanan film\, İthaka kralı Odisseus'un Truva Savaşı sonrası doğduğu topraklara dönüş yolunda yaşadığı maceraları konu ediniyor.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/124\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/the-odyssey-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~3f8609ac-3624-40cc-b715-2aab5ad4f799
+SUMMARY:The Odyssey
+UID:f06fe319-bd5c-42e5-9f06-0a59f480a7c8@f06f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261218
+CATEGORIES:Vizyondaki Film
+DESCRIPTION:🎬 Tür: Aksiyon\n📄 Özet: “Avengers: Doomsday”de\, üç farklı evrenden sevilen kahramanlar ölümcül bir çarpışmaya sürüklenecek ve daha önce hiç karşılaşmadıkları büyüklükte varoluşsal bir tehditle yüzleşecekler.\n▶️ Fragman: https://cdn-video.marsgate.tr/m3u/181\n🔗 Detay: https://www.paribucineverse.com/aksiyon-filmleri/avengers-doomsday-filmi-izle\n🎟 Bilet: https://www.paribucineverse.com/biletleme/~step~session~film~bd994021-eb4c-4db2-ae10-7cc7f14d5689
+SUMMARY:Avengers: Doomsday
+UID:4290d8f7-d7a2-4af5-af9b-a49fb9871694@4290.org
 END:VEVENT
 END:VCALENDAR
